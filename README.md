@@ -6,10 +6,6 @@ This project is a full-stack JavaScript application with a React frontend, an Ex
 
 > **Academic evidence note:** Seeded restaurant records are fictional sample data. The application has been verified locally; it is not claimed to be deployed. Capture your own screenshots from the running application before presenting GUI evidence.
 
-## Final Review materials
-
-The Stage 1 SRM Final Review checklist, report, implementation/design/testing documentation, tools inventory, and screenshot/demo checklist are in [`final-review/`](./final-review/). These are review-stage materials, not the Stage 2 final-submission package.
-
 ## Current MVP features
 
 ### Customer
@@ -74,7 +70,6 @@ restaurant-reservation-mvp/
 │   │   ├── App.jsx
 │   │   └── main.jsx
 │   └── index.html
-├── docs/
 └── README.md
 ```
 
